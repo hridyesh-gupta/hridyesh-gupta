@@ -1,23 +1,30 @@
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Hridyesh+Gupta!;" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=3500&lines=Hi+There!+👋;I'm+Hridyesh+Gupta!;Software+engineer+at+Zelarsoft;Wikimedia+open+source+contributor;Community+builder+by+default" alt="Hi there! I'm Hridyesh Gupta, a software engineer, open source contributor and community builder." />
 </h1>
 
+<p align="center">
+  <a href="https://hridyesh.com"><img src="https://img.shields.io/badge/Portfolio-hridyesh.com-DE1D8D?style=for-the-badge" alt="Portfolio: hridyesh.com" /></a>
+  <a href="https://opensource.hridyesh.com"><img src="https://img.shields.io/badge/Open%20source-live%20contributions-000000?style=for-the-badge" alt="Open source contributions, updated live" /></a>
+  <a href="https://hridyesh.com/resume"><img src="https://img.shields.io/badge/Resume-PDF-444444?style=for-the-badge" alt="Resume" /></a>
+</p>
 
-- 🌐 I'm an open source mentor/contributor and full stack web developer from India.
-  
-- 🔭 I worked as an intern at CERN in Geneva, Switzerland.
+- 🌐 I'm a software engineer at **Zelarsoft**, a **Wikimedia open source** contributor and a community builder from India.
 
-- 🌱 I’m currently learning **Agentic AI and automations**
+- 🤖 At work I build **AI agents** with Python, FastAPI and LangGraph.
 
-- 👨‍💻 All of my projects are available at [https://hridyesh.com/projects](https://hridyesh.com/projects)
+- 🔭 I was a **Summer Student at CERN** in Geneva in 2025, where I built [CERNipedia](https://hridyesh.com/work/cernipedia).
 
-- 💬 I am passionate about **Open Source and Tech Communities**
+- 🧩 My open source contributions, updated live: [opensource.hridyesh.com](https://opensource.hridyesh.com)
 
-- 📫 Know more about me **https://hridyesh.com/**
+- 💬 I co-organize **WikiClub Tech India**, **GDG Prayagraj** and **TFUG Prayagraj**, and I mentor new contributors through **Road to Wiki**.
 
-- 📄 Know about my experiences [https://resume.hridyesh.com/](https://resume.hridyesh.com/)
+- 👨‍💻 All of my projects: [hridyesh.com/work](https://hridyesh.com/work)
 
-- 📝 I often write articles on [https://medium.com/@hridyesh-gupta](https://medium.com/@hridyesh-gupta)
+- 📄 My resume: [hridyesh.com/resume](https://hridyesh.com/resume)
+
+- 📝 I write articles on [Medium](https://medium.com/@hridyesh-gupta) and [Diff, the Wikimedia blog](https://diff.wikimedia.org/2025/01/29/introducing-wikiclub-tech-empowering-young-open-source-enthusiasts-in-india/)
+
+- 📫 Reach me at [work@hridyesh.com](mailto:work@hridyesh.com)
 
 ## Badges
 
@@ -225,6 +232,18 @@
   </a>
   <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
     <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
+  </a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
+  </a>
+  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/>
+  </a>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
+  </a>
+  <a href="https://www.cloudflare.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="cloudflare" width="40" height="40"/>
   </a>
 </p>
 
