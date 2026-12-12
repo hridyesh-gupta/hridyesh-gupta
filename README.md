@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=3500&lines=Hi+There!+👋;I'm+Hridyesh+Gupta!;Software+engineer+at+Zelarsoft;Wikimedia+open+source+contributor;Community+builder+by+default" alt="Hi there! I'm Hridyesh Gupta, a software engineer, open source contributor and community builder." />
+    <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=3500&lines=Hi+There!+👋;I'm+Hridyesh+Gupta!;" alt="Hi there! I'm Hridyesh Gupta!" />
 </h1>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="https://opensource.hridyesh.com"><img src="https://img.shields.io/badge/Open%20source-live%20contributions-000000?style=for-the-badge" alt="Open source contributions, updated live" /></a>
   <a href="https://hridyesh.com/resume"><img src="https://img.shields.io/badge/Resume-PDF-444444?style=for-the-badge" alt="Resume" /></a>
 </p>
-
+[![Open source contributions](https://opensource.hridyesh.com/badge.svg)](https://opensource.hridyesh.com)
 - 🌐 I'm a software engineer at **Zelarsoft**, a **Wikimedia open source** contributor and a community builder from India.
 
 - 🤖 At work I build **AI agents** with Python, FastAPI and LangGraph.
