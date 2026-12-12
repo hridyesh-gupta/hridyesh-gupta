@@ -7,7 +7,6 @@
   <a href="https://opensource.hridyesh.com"><img src="https://img.shields.io/badge/Open%20source-live%20contributions-000000?style=for-the-badge" alt="Open source contributions, updated live" /></a>
   <a href="https://hridyesh.com/resume"><img src="https://img.shields.io/badge/Resume-PDF-444444?style=for-the-badge" alt="Resume" /></a>
 </p>
-[![Open source contributions](https://opensource.hridyesh.com/badge.svg)](https://opensource.hridyesh.com)
 - 🌐 I'm a software engineer at **Zelarsoft**, a **Wikimedia open source** contributor and a community builder from India.
 
 - 🤖 At work I build **AI agents** with Python, FastAPI and LangGraph.
